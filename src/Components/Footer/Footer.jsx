@@ -23,7 +23,7 @@ const Footer = () => {
             <FaPhoneAlt />
             <p className="py-5 pl-3">
               {" "}
-              <a href="tel:+16623361291">+1 (662) 336-1291</a>{" "}
+              <a href="tel:+16623361291">+1 (662) 435-1292</a>{" "}
             </p>
           </div>
           <div className="flex items-center">
@@ -31,8 +31,8 @@ const Footer = () => {
             <small>
               {" "}
               <p className="pl-3">
-                <a href="mailto:universalexpressdelivery96@gmail.com">
-                  universalexpressdelivery96@gmail.com
+                <a href="mailto:gexpresscustomerservice@gmail.com">
+                  gexpresscustomerservice@gmail.com
                 </a>
               </p>
             </small>
@@ -64,7 +64,7 @@ const Footer = () => {
             <input
               type="text"
               className="px-10 py-3 outline-none my-2 mr-3 w-[95%] md:w-[100%] text-slate-500"
-              placeholder="e.g universalexpressdelivery96@gmail.com....."
+              placeholder="e.g gexpresscustomerservice@gmail.com....."
               required
             />
             <button className="bg-[#00d38c] btn text-white">Submit</button>

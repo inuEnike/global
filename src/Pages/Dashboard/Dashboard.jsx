@@ -58,8 +58,8 @@ const Dashboard = () => {
                   <p className=" font-bold">ON HOLD</p>
                   <p className="text-sm lowercase text-[#00d38c]">
                     Please contact customer care or email{" "}
-                    <a href="mailto:universalexpressdelivery96@gmail.com">
-                      universalexpressdelivery96@gmail.com
+                    <a href="mailto:gexpresscustomerservice@gmail.com">
+                      gexpresscustomerservice@gmail.com
                     </a>
                   </p>
                 </div>
@@ -176,7 +176,7 @@ const Dashboard = () => {
                 </h2>
               </div>
 
-              <div className="flex justify-evenly border-none">
+              {/* <div className="flex justify-evenly border-none">
                 <h2 className="border w-full text-center py-5 text-slate-500 ">
                   Delivery Date
                 </h2>
@@ -184,7 +184,7 @@ const Dashboard = () => {
                   {det.deliveryDate &&
                     new Date(det.deliveryDate).toLocaleDateString()}
                 </h2>
-              </div>
+              </div> */}
 
               <div className="flex justify-evenly border-none">
                 <h2 className="border w-full text-center py-5 text-slate-500 bg-slate-100">
